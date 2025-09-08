@@ -28,7 +28,7 @@ Built with **React, Tailwind CSS, Leaflet, and Chart.js**, the simulator helps b
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/USERNAME/impactor-2025-simulator.git
+git clone https://github.com/DCP0001/Interactive-Asteroid-Impact-Mitigation-Simulator.git
 cd impactor-2025-simulator
 ```
 
