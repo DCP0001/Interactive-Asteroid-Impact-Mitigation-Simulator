@@ -89,4 +89,4 @@ Contributions are welcome!
 ---
 
 ## 📜 License
-MIT License © 2025
+
