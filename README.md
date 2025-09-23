@@ -88,5 +88,3 @@ Contributions are welcome!
 
 ---
 
-## 📜 License
-
