@@ -87,6 +87,3 @@ Contributions are welcome!
 - Submit a PR  
 
 ---
-
-## 📜 License
-
